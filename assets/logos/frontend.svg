@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Frontend Developer code icon">
+  <rect x="6" y="10" width="52" height="44" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/>
+  <line x1="6" y1="22" x2="58" y2="22" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="14" cy="16" r="2" fill="#f87171"/>
+  <circle cx="21" cy="16" r="2" fill="#fbbf24"/>
+  <circle cx="28" cy="16" r="2" fill="#34d399"/>
+  <polyline points="24,33 17,39 24,45" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="40,33 47,39 40,45" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="35" y1="31" x2="29" y2="47" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+</svg>

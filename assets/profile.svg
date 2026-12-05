@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Portrait illustration">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="28" fill="url(#bgGrad)"/>
+  <circle cx="260" cy="64" r="46" fill="#38bdf8" opacity="0.14"/>
+  <circle cx="62" cy="256" r="54" fill="#818cf8" opacity="0.14"/>
+  <circle cx="160" cy="122" r="52" fill="url(#accentGrad)"/>
+  <path d="M74 284c8-56 42-86 86-86s78 30 86 86H74z" fill="url(#accentGrad)" opacity="0.9"/>
+  <circle cx="160" cy="122" r="42" fill="#e2e8f0" opacity="0.18"/>
+  <rect x="116" y="216" width="88" height="10" rx="5" fill="#0f172a" opacity="0.35"/>
+</svg>

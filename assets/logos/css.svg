@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="CSS3 logo">
+  <path d="M9 6h46l-4.2 46.8L32 58l-18.8-5.2L9 6z" fill="#1572b6"/>
+  <path d="M32 10v44l15.2-4.2L50.6 10H32z" fill="#33a9dc"/>
+  <path d="M32 23H20.2l.5 6H32v-6zm0-10H19.4l.5 6H32v-6zm0 27.9l-6.6-1.8-.4-4.6h-6l.7 9.2 12.3 3.4v-6.2z" fill="#ebebeb"/>
+  <path d="M32 23v6h7.2l-.7 8.1-6.5 1.8v6.2l12.2-3.4 1.6-18.7H32zm0-10v6h14.1l.5-6H32z" fill="#ffffff"/>
+</svg>
